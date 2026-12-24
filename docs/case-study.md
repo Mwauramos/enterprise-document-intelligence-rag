@@ -1,4 +1,4 @@
-# Portfolio case study and proposed ZENIK.AI page
+# Portfolio case study
 
 ## Enterprise Document Intelligence & RAG
 
@@ -14,6 +14,6 @@ An initial 100-question Kenya DHS benchmark supported configuration selection. A
 
 **Gallery** [Document Library](../visuals/library.png) · [Source Inspector](../visuals/source_inspector.png) · [Document Intelligence](../visuals/intelligence.png) · [Evaluation Dashboard](../visuals/evaluation.png) · [System Monitoring](../visuals/monitor.png)
 
-The proposed public demonstration uses a separate fixed public-domain archive corpus. It disables uploads and external API use. The Kenya DHS evaluation artefacts document source links and aggregate labels. The demonstration, repository and portfolio page await final release approval.
+The public demonstration uses a separate fixed public-domain archive corpus. It disables uploads and external API use. The Kenya DHS evaluation artefacts document source links and aggregate labels. [Live archive demo](https://zenik-document-intelligence.streamlit.app/) · [ZENIK.AI case study](https://mwauramos.github.io/zenik-ai/projects/enterprise-document-intelligence-rag/)
 
 [Fixed public-domain preview screenshot](../visuals/demo_preview.png)

@@ -44,6 +44,8 @@ Those results are from Windows. Docker reproduced all three gates and answered 4
 - [Security and limitations](docs/security.md) · [Reproduction and deployment](docs/reproduce.md)
 - [Technical audit](docs/audit.md) · [Portfolio case study](docs/case-study.md)
 
-The proposed public preview uses a separate public-domain archive corpus and disables uploads, external generation and cross-encoder overrides. The release candidate awaits publication approval.
+The [public archive demo](https://zenik-document-intelligence.streamlit.app/) uses a separate public-domain corpus. It disables uploads, external generation and cross-encoder overrides. The [ZENIK.AI case study](https://mwauramos.github.io/zenik-ai/projects/enterprise-document-intelligence-rag/) shows the architecture, measured results and application screenshots.
 
-[Fixed public-domain preview screenshot](visuals/demo_preview.png)
+The repository is publicly viewable. No separate open-source license is granted for the project code. See the source attribution for publisher terms.
+
+[Public archive demo screenshot](visuals/demo_preview.png)
