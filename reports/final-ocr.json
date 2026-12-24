@@ -1,0 +1,88 @@
+{
+  "engine": "tesseract 5.5.0",
+  "sources": [
+    {
+      "id": "nara-declaration",
+      "source": "https://www.archives.gov/files/founding-docs/declaration-of-independence.pdf",
+      "sha256": "8fde9ace63d20a3bb0ac5ccab805b7060ed74ec33cf0b6f127bcd70f91dbab2e",
+      "original_pdf_page": null,
+      "ocr_input_pages": 2,
+      "input": "original handwritten image-only PDF",
+      "extracted_without_ocr": 0,
+      "pages_with_ocr": [],
+      "ocr_blocks": 0,
+      "anchor_matches": [],
+      "anchor_count": 5,
+      "page_warnings": [
+        "Page 1: no readable text",
+        "Page 2: no readable text",
+        "No indexable content"
+      ],
+      "production_gate": false,
+      "success": false
+    },
+    {
+      "id": "nara-bill-of-rights",
+      "source": "https://www.archives.gov/files/historical-docs/doc-content/images/bill-of-rights.pdf",
+      "sha256": "d0f35eb2804433f5698c7761624f9c436f623fe2985ac9ef0dbb1fa93bd5277f",
+      "original_pdf_page": null,
+      "ocr_input_pages": 1,
+      "input": "original handwritten image-only PDF",
+      "extracted_without_ocr": 0,
+      "pages_with_ocr": [],
+      "ocr_blocks": 0,
+      "anchor_matches": [],
+      "anchor_count": 5,
+      "page_warnings": [
+        "Page 1: no readable text",
+        "No indexable content"
+      ],
+      "production_gate": false,
+      "success": false
+    },
+    {
+      "id": "loc-constitution-1920",
+      "source": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/constitutionofun00unit_10/constitutionofun00unit_10.pdf",
+      "sha256": "ac546defc3d25230c8b0953a130f37fe592ec735323174d6d2148de560ffa595",
+      "original_pdf_page": 4,
+      "ocr_input_pages": 1,
+      "input": "image-only copy of original printed scan page",
+      "extracted_without_ocr": 0,
+      "pages_with_ocr": [
+        "page 1"
+      ],
+      "ocr_blocks": 3,
+      "anchor_matches": [
+        "congress",
+        "states"
+      ],
+      "anchor_count": 3,
+      "page_warnings": [],
+      "production_gate": true,
+      "success": true
+    },
+    {
+      "id": "loc-virginia-1788",
+      "source": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe17/rbpe179/1790110b/1790110b.pdf",
+      "sha256": "ffb4ae45be5a762f71bc884e6fcb28af982fc80c5fcca13edd6a81433ca18cf9",
+      "original_pdf_page": 6,
+      "ocr_input_pages": 1,
+      "input": "image-only copy of original printed scan page",
+      "extracted_without_ocr": 0,
+      "pages_with_ocr": [
+        "page 1"
+      ],
+      "ocr_blocks": 13,
+      "anchor_matches": [
+        "constitution",
+        "delegates",
+        "people",
+        "virginia"
+      ],
+      "anchor_count": 4,
+      "page_warnings": [],
+      "production_gate": true,
+      "success": true
+    }
+  ]
+}

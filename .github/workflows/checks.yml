@@ -1,0 +1,28 @@
+name: Release candidate checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build test and runtime images
+        run: |
+          docker build --target checks -t zenik-rag:checks .
+          docker build --target runtime -t zenik-rag:runtime .
+      - name: Run tests and audit resolved dependencies
+        run: |
+          docker run --rm zenik-rag:checks
+          docker run --rm zenik-rag:runtime python -m pip check
+          docker run --rm zenik-rag:checks python -m evaluation.audit_installed
+      - name: Verify real archive OCR
+        run: |
+          mkdir -p .rag/ci-assets
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD/.rag/ci-assets:/assets" zenik-rag:runtime python -m deployment.fixed_demo acquire --assets /assets
+          docker run --rm -v "$PWD/.rag/ci-assets:/assets:ro" zenik-rag:runtime python -m evaluation.verify_ocr /assets
+      - name: Review candidate file inventory
+        run: python3 -m evaluation.release_check

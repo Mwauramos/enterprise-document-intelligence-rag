@@ -1,0 +1,20 @@
+{
+  "id": "dense-table-term-coverage-v1",
+  "mode": "dense",
+  "strategy": "table",
+  "rerank": true,
+  "reranker": "idf_term_coverage_v1",
+  "candidate_pool": 24,
+  "chunk_words": 180,
+  "overlap_words": 30,
+  "k": 5,
+  "provider": "offline",
+  "source_sha256": {
+    "rag/search.py": "90c75b901cbce513867f0f38e831ae665a4ea2432dd7c2c24335ee2f0498eda0",
+    "rag/answer.py": "718f90f2c767fad0ae0d4aa8d0115a9f13ecf6c165c90e30804493f128f0b059",
+    "rag/parsers.py": "87957fb1973d917f735cffffc543b102c28e1473adb94fe9c80ade6a0aa59ea3",
+    "rag/counties.py": "0e3e9fb47efbc9e32ecfc874f7f6d4487e1812fd6fac5a40ccb80f52d3583010",
+    "rag/store.py": "d2b83f72f941c7d6a083a3eb4c9ac697353f183c2f3010208e6050b55361bc52"
+  },
+  "selection": "Original 80 held-out questions were used to choose mode. Remediation used the separate original 20-question development split. Configuration and implementation frozen before running final evaluation."
+}

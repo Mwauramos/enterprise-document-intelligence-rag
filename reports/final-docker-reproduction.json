@@ -1,0 +1,2953 @@
+{
+  "run_id": "final-1f9d992221",
+  "split": "final",
+  "k": 5,
+  "timestamp": "2026-12-24T06:44:34.306680+00:00",
+  "benchmark_sha256": "1f9d992221cfb25d0b754c1960c88f07732ad0709215874a8cd4ed73e922fe96",
+  "historical_sha256": "57f0a8f4d36a602e667bfea807a2cd51251b2141aad551945a453927ab8fc451",
+  "frozen_config_sha256": "595ab48308d2ef91aa59600550e2d8e3365de0d712db8410e6e1855c5b46cec3",
+  "corpus_sha256": "272613412845737fefda15102f3e5c26036ac28236af5afbcec79106b6b41f55",
+  "scorer_sha256": "19dece188af9e6114cb3ce3ea729ea91c18294d5f90885408dc14df65b5a06e0",
+  "python": "3.14.11",
+  "sklearn": "1.10.0",
+  "search": "bm25-lsa96-rrf-v1",
+  "prompt": "extractive-selector-v3",
+  "reranker": "idf_term_coverage_v1",
+  "indexed_documents": 13,
+  "chunks": 7292,
+  "combinations": [
+    {
+      "key": "dense-table-term-coverage-v1",
+      "strategy": "table",
+      "mode": "dense",
+      "rerank": true,
+      "fit_ms": 1046.06129900003,
+      "gates": {
+        "recall": true,
+        "citation_correctness": true,
+        "abstention_accuracy": true
+      },
+      "n": 63,
+      "n_answerable": 51,
+      "n_unanswerable": 12,
+      "n_cross_document": 8,
+      "n_emitted_claims": 48,
+      "n_expected_facts": 69,
+      "recall": 0.9215686274509803,
+      "precision": 0.203921568627451,
+      "mrr": 0.8588235294117647,
+      "ndcg": 0.8734786515478072,
+      "source_coverage": 0.9215686274509803,
+      "answer_correctness": 0.873015873015873,
+      "answerable_correctness": 0.8431372549019608,
+      "faithfulness": 1.0,
+      "citation_correctness": 1.0,
+      "citation_completeness": 0.8405797101449275,
+      "numerical_accuracy": 0.9333333333333333,
+      "abstention_accuracy": 1.0,
+      "cross_document_correctness": 0.625,
+      "unsupported_claims": 0,
+      "mean_ms": 9.11301746031746,
+      "p95_ms": 10.6932,
+      "retrieval_p95_ms": 10.219,
+      "generation_p95_ms": 0.6475,
+      "provider_tokens": 0,
+      "api_cost_usd": 0,
+      "error_rate": 0,
+      "timeout_rate": 0
+    }
+  ],
+  "cases": {
+    "dense-table-term-coverage-v1": [
+      {
+        "id": "F001",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ]
+        ],
+        "ms": 10.6932,
+        "retrieval_ms": 9.3609,
+        "generation_ms": 1.0875,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F002",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 8.9071,
+        "retrieval_ms": 8.5571,
+        "generation_ms": 0.2807,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F003",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ]
+        ],
+        "ms": 9.4042,
+        "retrieval_ms": 9.0397,
+        "generation_ms": 0.2925,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F004",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 9.6058,
+        "retrieval_ms": 8.5407,
+        "generation_ms": 0.6475,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F005",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ]
+        ],
+        "ms": 10.1899,
+        "retrieval_ms": 9.4156,
+        "generation_ms": 0.3781,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F006",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 8.5565,
+        "retrieval_ms": 8.1415,
+        "generation_ms": 0.3239,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F007",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": false,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 0.2,
+          "ndcg": 0.38685280723454163,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ]
+        ],
+        "ms": 7.8336,
+        "retrieval_ms": 7.6215,
+        "generation_ms": 0.1798,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F008",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ]
+        ],
+        "ms": 8.3406,
+        "retrieval_ms": 7.7492,
+        "generation_ms": 0.2474,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F009",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ]
+        ],
+        "ms": 9.1072,
+        "retrieval_ms": 8.5836,
+        "generation_ms": 0.2192,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F010",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ]
+        ],
+        "ms": 8.7411,
+        "retrieval_ms": 8.4657,
+        "generation_ms": 0.2143,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F011",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": false,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 0.2,
+          "ndcg": 0.38685280723454163,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ]
+        ],
+        "ms": 8.2441,
+        "retrieval_ms": 8.022,
+        "generation_ms": 0.1861,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F012",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ]
+        ],
+        "ms": 8.4482,
+        "retrieval_ms": 7.8198,
+        "generation_ms": 0.2851,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F013",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ]
+        ],
+        "ms": 9.1096,
+        "retrieval_ms": 8.6403,
+        "generation_ms": 0.226,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F014",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ]
+        ],
+        "ms": 8.3307,
+        "retrieval_ms": 8.0753,
+        "generation_ms": 0.1911,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F015",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 8.3409,
+        "retrieval_ms": 8.0958,
+        "generation_ms": 0.1839,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F016",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ]
+        ],
+        "ms": 8.3412,
+        "retrieval_ms": 8.0309,
+        "generation_ms": 0.2371,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F017",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ]
+        ],
+        "ms": 8.9485,
+        "retrieval_ms": 8.4663,
+        "generation_ms": 0.2215,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F018",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 8.2951,
+        "retrieval_ms": 7.959,
+        "generation_ms": 0.2547,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F019",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ]
+        ],
+        "ms": 8.4352,
+        "retrieval_ms": 8.186,
+        "generation_ms": 0.19,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F020",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ]
+        ],
+        "ms": 8.996,
+        "retrieval_ms": 8.1206,
+        "generation_ms": 0.3798,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F021",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ]
+        ],
+        "ms": 8.5117,
+        "retrieval_ms": 8.0497,
+        "generation_ms": 0.2042,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F022",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 8.5855,
+        "retrieval_ms": 8.3328,
+        "generation_ms": 0.1894,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F023",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": false,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 0.2,
+          "ndcg": 0.38685280723454163,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ]
+        ],
+        "ms": 8.2708,
+        "retrieval_ms": 8.0359,
+        "generation_ms": 0.1998,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F024",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ]
+        ],
+        "ms": 9.0165,
+        "retrieval_ms": 8.6842,
+        "generation_ms": 0.2504,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F025",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ]
+        ],
+        "ms": 8.9225,
+        "retrieval_ms": 8.1786,
+        "generation_ms": 0.2582,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F026",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ]
+        ],
+        "ms": 9.9606,
+        "retrieval_ms": 9.6618,
+        "generation_ms": 0.2324,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F027",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-kwale",
+            "page 1"
+          ]
+        ],
+        "ms": 8.4912,
+        "retrieval_ms": 8.2414,
+        "generation_ms": 0.1877,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F028",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ]
+        ],
+        "ms": 9.329,
+        "retrieval_ms": 8.8055,
+        "generation_ms": 0.231,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F029",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ]
+        ],
+        "ms": 9.1644,
+        "retrieval_ms": 8.6395,
+        "generation_ms": 0.2306,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F030",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ]
+        ],
+        "ms": 8.6363,
+        "retrieval_ms": 8.3891,
+        "generation_ms": 0.1864,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F031",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ]
+        ],
+        "ms": 8.4555,
+        "retrieval_ms": 8.2058,
+        "generation_ms": 0.1873,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F032",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ]
+        ],
+        "ms": 8.4058,
+        "retrieval_ms": 8.1035,
+        "generation_ms": 0.2303,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F033",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ]
+        ],
+        "ms": 8.6138,
+        "retrieval_ms": 8.0811,
+        "generation_ms": 0.196,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F034",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ]
+        ],
+        "ms": 8.6723,
+        "retrieval_ms": 8.4056,
+        "generation_ms": 0.1847,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F035",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ]
+        ],
+        "ms": 8.073,
+        "retrieval_ms": 7.8268,
+        "generation_ms": 0.1865,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F036",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 9.1969,
+        "retrieval_ms": 8.6064,
+        "generation_ms": 0.2283,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F037",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ]
+        ],
+        "ms": 8.8512,
+        "retrieval_ms": 8.2993,
+        "generation_ms": 0.2748,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F038",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 8.357,
+        "retrieval_ms": 8.1146,
+        "generation_ms": 0.1841,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F039",
+        "category": "table_numeric",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": false,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 0.2,
+          "ndcg": 0.38685280723454163,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ]
+        ],
+        "ms": 8.0704,
+        "retrieval_ms": 7.8401,
+        "generation_ms": 0.1861,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F040",
+        "category": "within_table",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ]
+        ],
+        "ms": 9.5939,
+        "retrieval_ms": 9.2252,
+        "generation_ms": 0.2554,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F041",
+        "category": "cross_document",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 2,
+        "faithful_claims": 2,
+        "correct_citations": 2,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.4,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ]
+        ],
+        "ms": 9.2553,
+        "retrieval_ms": 8.9795,
+        "generation_ms": 0.1945,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F042",
+        "category": "cross_document",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 2,
+        "faithful_claims": 2,
+        "correct_citations": 2,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.4,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-garissa",
+            "page 1"
+          ]
+        ],
+        "ms": 8.1181,
+        "retrieval_ms": 7.8775,
+        "generation_ms": 0.1705,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F043",
+        "category": "cross_document",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 2,
+        "faithful_claims": 2,
+        "correct_citations": 2,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.4,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ],
+          [
+            "kdhs-kwale",
+            "page 1"
+          ]
+        ],
+        "ms": 8.6991,
+        "retrieval_ms": 8.3691,
+        "generation_ms": 0.2523,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F044",
+        "category": "cross_document",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 2,
+        "faithful_claims": 2,
+        "correct_citations": 2,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.4,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ]
+        ],
+        "ms": 8.1991,
+        "retrieval_ms": 7.9171,
+        "generation_ms": 0.2097,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F045",
+        "category": "cross_document",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 2,
+        "claims": 2,
+        "faithful_claims": 2,
+        "correct_citations": 2,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.4,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ]
+        ],
+        "ms": 9.0468,
+        "retrieval_ms": 8.7958,
+        "generation_ms": 0.1762,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F046",
+        "category": "publication_date",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": false,
+        "retrieval": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0,
+          "source_coverage": 0.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-fr151",
+            "page 2"
+          ],
+          [
+            "kdhs-fr229",
+            "page 2"
+          ],
+          [
+            "kdhs-fr102",
+            "page 276"
+          ],
+          [
+            "kdhs-fr102",
+            "page 238"
+          ],
+          [
+            "kdhs-fr102",
+            "page 224"
+          ]
+        ],
+        "ms": 8.2027,
+        "retrieval_ms": 7.942,
+        "generation_ms": 0.2216,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F047",
+        "category": "publication_date",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-fr151",
+            "page 2"
+          ],
+          [
+            "kdhs-fr229",
+            "page 2"
+          ],
+          [
+            "kdhs-fr151",
+            "page 325"
+          ],
+          [
+            "kdhs-fr151",
+            "page 324"
+          ],
+          [
+            "kdhs-fr151",
+            "page 329"
+          ]
+        ],
+        "ms": 11.2618,
+        "retrieval_ms": 10.219,
+        "generation_ms": 0.1191,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F048",
+        "category": "publication_date",
+        "answerable": true,
+        "expected_facts": 1,
+        "facts_found": 1,
+        "claims": 1,
+        "faithful_claims": 1,
+        "correct_citations": 1,
+        "unsupported_claims": 0,
+        "abstained": false,
+        "correct": true,
+        "retrieval": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-fr229",
+            "page 2"
+          ],
+          [
+            "kdhs-fr151",
+            "page 2"
+          ],
+          [
+            "kdhs-fr229",
+            "page 297"
+          ],
+          [
+            "kdhs-fr229",
+            "page 411"
+          ],
+          [
+            "kdhs-fr229",
+            "page 374"
+          ]
+        ],
+        "ms": 9.8177,
+        "retrieval_ms": 9.3435,
+        "generation_ms": 0.2015,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F049",
+        "category": "cross_edition",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": false,
+        "retrieval": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0,
+          "source_coverage": 0.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-fr102",
+            "page 270"
+          ],
+          [
+            "kdhs-fr102",
+            "page 242"
+          ],
+          [
+            "kdhs-fr151",
+            "page 324"
+          ],
+          [
+            "kdhs-fr151",
+            "page 317"
+          ],
+          [
+            "kdhs-fr151",
+            "page 325"
+          ]
+        ],
+        "ms": 10.7371,
+        "retrieval_ms": 10.5439,
+        "generation_ms": 0.1532,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F050",
+        "category": "cross_edition",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": false,
+        "retrieval": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0,
+          "source_coverage": 0.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-fr229",
+            "page 368"
+          ],
+          [
+            "kdhs-fr229",
+            "page 84"
+          ],
+          [
+            "kdhs-fr229",
+            "page 75"
+          ],
+          [
+            "kdhs-fr102",
+            "page 270"
+          ],
+          [
+            "kdhs-fr102",
+            "page 275"
+          ]
+        ],
+        "ms": 10.6879,
+        "retrieval_ms": 10.5456,
+        "generation_ms": 0.1028,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F051",
+        "category": "cross_edition",
+        "answerable": true,
+        "expected_facts": 2,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": false,
+        "retrieval": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0,
+          "source_coverage": 0.0
+        },
+        "observed_sources": [
+          [
+            "kdhs-fr229",
+            "page 368"
+          ],
+          [
+            "kdhs-fr151",
+            "page 324"
+          ],
+          [
+            "kdhs-fr151",
+            "page 317"
+          ],
+          [
+            "kdhs-fr151",
+            "page 325"
+          ],
+          [
+            "kdhs-fr229",
+            "page 25"
+          ]
+        ],
+        "ms": 9.0141,
+        "retrieval_ms": 8.8184,
+        "generation_ms": 0.1554,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F052",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ]
+        ],
+        "ms": 10.2858,
+        "retrieval_ms": 10.2037,
+        "generation_ms": 0.0657,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F053",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-fr151",
+            "page 126"
+          ],
+          [
+            "kdhs-fr151",
+            "page 81"
+          ],
+          [
+            "kdhs-fr151",
+            "page 75"
+          ],
+          [
+            "kdhs-fr151",
+            "page 82"
+          ],
+          [
+            "kdhs-fr151",
+            "page 75"
+          ]
+        ],
+        "ms": 9.7033,
+        "retrieval_ms": 9.5727,
+        "generation_ms": 0.103,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F054",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-fr229",
+            "page 46"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-fr229",
+            "page 47"
+          ],
+          [
+            "kdhs-fr229",
+            "page 47"
+          ],
+          [
+            "kdhs-fr151",
+            "page 46"
+          ]
+        ],
+        "ms": 10.1825,
+        "retrieval_ms": 9.4762,
+        "generation_ms": 0.6878,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F055",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-fr229",
+            "page 126"
+          ],
+          [
+            "kdhs-fr151",
+            "page 134"
+          ],
+          [
+            "kdhs-fr229",
+            "page 20"
+          ],
+          [
+            "kdhs-fr151",
+            "page 75"
+          ],
+          [
+            "kdhs-fr151",
+            "page 20"
+          ]
+        ],
+        "ms": 11.9494,
+        "retrieval_ms": 11.162,
+        "generation_ms": 0.7695,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F056",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-fr229",
+            "page 167"
+          ],
+          [
+            "kdhs-fr102",
+            "page 140"
+          ],
+          [
+            "kdhs-fr229",
+            "page 167"
+          ],
+          [
+            "kdhs-fr229",
+            "page 166"
+          ],
+          [
+            "kdhs-fr151",
+            "page 186"
+          ]
+        ],
+        "ms": 10.1953,
+        "retrieval_ms": 10.1528,
+        "generation_ms": 0.0162,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F057",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-fr102",
+            "page 272"
+          ],
+          [
+            "kdhs-fr151",
+            "page 321"
+          ],
+          [
+            "kdhs-fr151",
+            "page 325"
+          ],
+          [
+            "kdhs-fr151",
+            "page 324"
+          ],
+          [
+            "kdhs-fr102",
+            "page 229"
+          ]
+        ],
+        "ms": 9.972,
+        "retrieval_ms": 9.7141,
+        "generation_ms": 0.2404,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F058",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-isiolo",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-kwale",
+            "page 1"
+          ]
+        ],
+        "ms": 9.6284,
+        "retrieval_ms": 9.5963,
+        "generation_ms": 0.0162,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F059",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-kwale",
+            "page 1"
+          ],
+          [
+            "kdhs-vihiga",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ]
+        ],
+        "ms": 9.0831,
+        "retrieval_ms": 9.053,
+        "generation_ms": 0.0154,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F060",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-siaya",
+            "page 1"
+          ],
+          [
+            "kdhs-bungoma",
+            "page 1"
+          ],
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-baringo",
+            "page 1"
+          ]
+        ],
+        "ms": 10.1564,
+        "retrieval_ms": 9.991,
+        "generation_ms": 0.1526,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F061",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-fr151",
+            "page 41"
+          ],
+          [
+            "kdhs-fr151",
+            "page 32"
+          ],
+          [
+            "kdhs-fr102",
+            "page 39"
+          ],
+          [
+            "kdhs-fr151",
+            "page 38"
+          ],
+          [
+            "kdhs-fr229",
+            "page 45"
+          ]
+        ],
+        "ms": 9.5979,
+        "retrieval_ms": 9.5338,
+        "generation_ms": 0.0467,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F062",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-kericho",
+            "page 1"
+          ],
+          [
+            "kdhs-fr151",
+            "page 116"
+          ],
+          [
+            "kdhs-fr151",
+            "page 139"
+          ],
+          [
+            "kdhs-fr151",
+            "page 96"
+          ],
+          [
+            "kdhs-fr151",
+            "page 78"
+          ]
+        ],
+        "ms": 9.7256,
+        "retrieval_ms": 9.5665,
+        "generation_ms": 0.1434,
+        "error": false,
+        "timeout": false
+      },
+      {
+        "id": "F063",
+        "category": "unsupported",
+        "answerable": false,
+        "expected_facts": 0,
+        "facts_found": 0,
+        "claims": 0,
+        "faithful_claims": 0,
+        "correct_citations": 0,
+        "unsupported_claims": 0,
+        "abstained": true,
+        "correct": true,
+        "retrieval": null,
+        "observed_sources": [
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-busia",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ],
+          [
+            "kdhs-nyeri",
+            "page 1"
+          ]
+        ],
+        "ms": 8.5537,
+        "retrieval_ms": 8.4008,
+        "generation_ms": 0.1379,
+        "error": false,
+        "timeout": false
+      }
+    ]
+  }
+}

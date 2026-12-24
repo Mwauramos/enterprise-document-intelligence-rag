@@ -1,0 +1,10 @@
+# Preserve the exact bytes covered by published hashes across platforms.
+evaluation/questions.jsonl -text
+evaluation/final_questions.jsonl -text
+evaluation/frozen_config.json -text
+data/final_manifest.json -text
+rag/search.py -text
+rag/answer.py -text
+rag/parsers.py -text
+rag/counties.py -text
+rag/store.py -text

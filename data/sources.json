@@ -1,0 +1,145 @@
+[
+  {
+    "id": "kdhs-fr380",
+    "title": "Kenya DHS 2022 Volume 1",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": 2023,
+    "survey_year": 2022,
+    "type": "report",
+    "url": "https://dhsprogram.com/pubs/pdf/FR380/FR380.pdf",
+    "version": "FR380",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-fr380bis",
+    "title": "Kenya DHS 2022 Volume 2",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": 2023,
+    "survey_year": 2022,
+    "type": "report",
+    "url": "https://dhsprogram.com/pubs/pdf/FR380/FR380bis.pdf",
+    "version": "FR380",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-pr143",
+    "title": "Kenya DHS 2022 Key Indicators Report",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": 2023,
+    "survey_year": 2022,
+    "type": "report",
+    "url": "https://dhsprogram.com/pubs/pdf/PR143/PR143.pdf",
+    "version": "PR143",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-sr277",
+    "title": "Kenya DHS 2022 Summary Report",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "report",
+    "url": "https://dhsprogram.com/pubs/pdf/SR277/SR277.pdf",
+    "version": "SR277",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-fr308",
+    "title": "Kenya DHS 2014 Final Report",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": 2015,
+    "survey_year": 2014,
+    "type": "report",
+    "url": "https://dhsprogram.com/pubs/pdf/FR308/FR308.pdf",
+    "version": "FR308",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-nairobicity",
+    "title": "Kenya DHS 2022 – Nairobi City County Fact Sheet",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "fact sheet",
+    "url": "https://dhsprogram.com/pubs/pdf/GF57/GF57NairobiCity.pdf",
+    "version": "GF57",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-mombasa",
+    "title": "Kenya DHS 2022 – Mombasa County Fact Sheet",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "fact sheet",
+    "url": "https://dhsprogram.com/pubs/pdf/GF57/GF57Mombasa.pdf",
+    "version": "GF57",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-kisumu",
+    "title": "Kenya DHS 2022 – Kisumu County Fact Sheet",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "fact sheet",
+    "url": "https://dhsprogram.com/pubs/pdf/GF57/GF57Kisumu.pdf",
+    "version": "GF57",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-nakuru",
+    "title": "Kenya DHS 2022 – Nakuru County Fact Sheet",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "fact sheet",
+    "url": "https://dhsprogram.com/pubs/pdf/GF57/GF57Nakuru.pdf",
+    "version": "GF57",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-kiambu",
+    "title": "Kenya DHS 2022 – Kiambu County Fact Sheet",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "fact sheet",
+    "url": "https://dhsprogram.com/pubs/pdf/GF57/GF57Kiambu.pdf",
+    "version": "GF57",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-kakamega",
+    "title": "Kenya DHS 2022 – Kakamega County Fact Sheet",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "fact sheet",
+    "url": "https://dhsprogram.com/pubs/pdf/GF57/GF57Kakamega.pdf",
+    "version": "GF57",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-kilifi",
+    "title": "Kenya DHS 2022 – Kilifi County Fact Sheet",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "fact sheet",
+    "url": "https://dhsprogram.com/pubs/pdf/GF57/GF57Kilifi.pdf",
+    "version": "GF57",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  },
+  {
+    "id": "kdhs-turkana",
+    "title": "Kenya DHS 2022 – Turkana County Fact Sheet",
+    "publisher": "Kenya National Bureau of Statistics and ICF",
+    "publication_year": null,
+    "survey_year": 2022,
+    "type": "fact sheet",
+    "url": "https://dhsprogram.com/pubs/pdf/GF57/GF57Turkana.pdf",
+    "version": "GF57",
+    "reuse": "Official public download. Local research use only in this project; no permission to redistribute inferred."
+  }
+]

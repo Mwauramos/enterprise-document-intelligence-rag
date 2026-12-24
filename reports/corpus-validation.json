@@ -1,0 +1,219 @@
+{
+  "documents_indexed": 13,
+  "pdf_pages": 1866,
+  "page_warnings": 46,
+  "chunks": {
+    "fixed": 5471,
+    "structure": 7771,
+    "table": 8779
+  },
+  "documents": [
+    {
+      "id": "kdhs-fr308",
+      "status": "indexed",
+      "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+      "page_count": 603,
+      "warnings": [
+        "Page 2: no readable text",
+        "Page 10: no readable text",
+        "Page 22: no readable text",
+        "Page 58: no readable text",
+        "Page 108: no readable text",
+        "Page 116: no readable text",
+        "Page 138: no readable text",
+        "Page 210: no readable text",
+        "Page 234: no readable text",
+        "Page 282: no readable text",
+        "Page 300: no readable text",
+        "Page 318: no readable text",
+        "Page 372: no readable text",
+        "Page 378: no readable text",
+        "Page 412: no readable text",
+        "Page 428: no readable text"
+      ],
+      "chunks": {
+        "fixed": 1783,
+        "structure": 2516,
+        "table": 2967
+      }
+    },
+    {
+      "id": "kdhs-fr380",
+      "status": "indexed",
+      "sha256": "202dd70451a0bd1d782ddcd104201770e7b17cd25de2719b2191035d2e770111",
+      "page_count": 700,
+      "warnings": [
+        "Page 2: no readable text",
+        "Page 26: no readable text",
+        "Page 38: no readable text",
+        "Page 41: no readable text",
+        "Page 108: no readable text",
+        "Page 216: no readable text",
+        "Page 232: no readable text",
+        "Page 274: no readable text",
+        "Page 284: no readable text",
+        "Page 344: no readable text",
+        "Page 430: no readable text",
+        "Page 512: no readable text",
+        "Page 594: no readable text",
+        "Page 626: no readable text",
+        "Page 700: no readable text"
+      ],
+      "chunks": {
+        "fixed": 2151,
+        "structure": 2405,
+        "table": 2596
+      }
+    },
+    {
+      "id": "kdhs-fr380bis",
+      "status": "indexed",
+      "sha256": "6631439d5b627a652fe52522682e86e48f0dc49828684f92fd8adc19b967eaf6",
+      "page_count": 414,
+      "warnings": [
+        "Page 2: no readable text",
+        "Page 6: no readable text",
+        "Page 22: no readable text",
+        "Page 128: no readable text",
+        "Page 152: no readable text",
+        "Page 162: no readable text",
+        "Page 164: no readable text",
+        "Page 192: no readable text",
+        "Page 406: no readable text",
+        "Page 414: no readable text"
+      ],
+      "chunks": {
+        "fixed": 1039,
+        "structure": 2299,
+        "table": 2525
+      }
+    },
+    {
+      "id": "kdhs-kakamega",
+      "status": "indexed",
+      "sha256": "f226e36b1d5a83a9e5497034e562464f7df8fbfa077237d942b0152435da16ea",
+      "page_count": 2,
+      "warnings": [],
+      "chunks": {
+        "fixed": 7,
+        "structure": 7,
+        "table": 13
+      }
+    },
+    {
+      "id": "kdhs-kiambu",
+      "status": "indexed",
+      "sha256": "8cd314e71e5159263f47eeffdd73ca708d7cb8ba2b34dc82a6cc43f7fb91cf55",
+      "page_count": 2,
+      "warnings": [],
+      "chunks": {
+        "fixed": 7,
+        "structure": 7,
+        "table": 13
+      }
+    },
+    {
+      "id": "kdhs-kilifi",
+      "status": "indexed",
+      "sha256": "e97787e37c7ee28ae2a4f2fa6cd3af3c01f0c2a6048339526cfb3d61985a6f45",
+      "page_count": 2,
+      "warnings": [],
+      "chunks": {
+        "fixed": 7,
+        "structure": 7,
+        "table": 13
+      }
+    },
+    {
+      "id": "kdhs-kisumu",
+      "status": "indexed",
+      "sha256": "6d24d6c941751d67d3e0735b8636d2d0c6319e0691a48135d49f342abf958e16",
+      "page_count": 2,
+      "warnings": [],
+      "chunks": {
+        "fixed": 7,
+        "structure": 7,
+        "table": 13
+      }
+    },
+    {
+      "id": "kdhs-mombasa",
+      "status": "indexed",
+      "sha256": "43d5050d16d3a9da97db3813037ae200a884b25f8bd9e694c9a70b118884e8b0",
+      "page_count": 2,
+      "warnings": [],
+      "chunks": {
+        "fixed": 7,
+        "structure": 7,
+        "table": 13
+      }
+    },
+    {
+      "id": "kdhs-nairobicity",
+      "status": "indexed",
+      "sha256": "88a4837d609255615fa7478c2166131fce47a9337304cfd24bb9f913a511c753",
+      "page_count": 2,
+      "warnings": [],
+      "chunks": {
+        "fixed": 8,
+        "structure": 8,
+        "table": 14
+      }
+    },
+    {
+      "id": "kdhs-nakuru",
+      "status": "indexed",
+      "sha256": "eabf7b3e99111270474c4ffac1e14ee0f932a49177eb83c6873e3a898829b549",
+      "page_count": 2,
+      "warnings": [],
+      "chunks": {
+        "fixed": 7,
+        "structure": 7,
+        "table": 13
+      }
+    },
+    {
+      "id": "kdhs-pr143",
+      "status": "indexed",
+      "sha256": "e18cd1e9cb5e0fd2daffc4db76c316ee379e3a60ea2563d84e3bc2149e214200",
+      "page_count": 105,
+      "warnings": [
+        "Page 2: no readable text",
+        "Page 12: no readable text",
+        "Page 18: no readable text",
+        "Page 104: no readable text"
+      ],
+      "chunks": {
+        "fixed": 355,
+        "structure": 403,
+        "table": 453
+      }
+    },
+    {
+      "id": "kdhs-sr277",
+      "status": "indexed",
+      "sha256": "bd40defbfcc974ee1b60d8a6d1ccddfff8e8c18ea5e0cda4b1ed66a2c8b5b85f",
+      "page_count": 28,
+      "warnings": [
+        "Page 28: no readable text"
+      ],
+      "chunks": {
+        "fixed": 86,
+        "structure": 91,
+        "table": 133
+      }
+    },
+    {
+      "id": "kdhs-turkana",
+      "status": "indexed",
+      "sha256": "27367eb397943567b2ae173cb745d27dfe66b1eb27fa745ecb38f6013822bca3",
+      "page_count": 2,
+      "warnings": [],
+      "chunks": {
+        "fixed": 7,
+        "structure": 7,
+        "table": 13
+      }
+    }
+  ]
+}
