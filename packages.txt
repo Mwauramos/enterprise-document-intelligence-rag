@@ -1,0 +1,5 @@
+build-essential
+libjpeg-dev
+zlib1g-dev
+tesseract-ocr
+tesseract-ocr-eng
