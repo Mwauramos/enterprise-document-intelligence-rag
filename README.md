@@ -33,19 +33,25 @@ Those results are from Windows. Docker reproduced all three gates and answered 4
 
 ## Screenshots
 
-[Research Workspace](visuals/research_workspace.png) · [Document Library](visuals/library.png) · [Source Inspector](visuals/source_inspector.png) · [Document Intelligence](visuals/intelligence.png) · [Evaluation Dashboard](visuals/evaluation.png) · [System Monitoring](visuals/monitor.png) · [Mobile](visuals/mobile_monitor.png)
+[Research Workspace](visuals/research_workspace.png) Â· [Document Library](visuals/library.png) Â· [Source Inspector](visuals/source_inspector.png) Â· [Document Intelligence](visuals/intelligence.png) Â· [Evaluation Dashboard](visuals/evaluation.png) Â· [System Monitoring](visuals/monitor.png) Â· [Mobile](visuals/mobile_monitor.png)
 
 ## Project references
 
 - [Architecture and retrieval configuration](docs/architecture.md)
-- [Original source manifest](data/manifest.json) · [Final evaluation manifest](data/final_manifest.json) · [Public-demo allowlist](data/demo_manifest.json)
-- [Original benchmark](evaluation/questions.jsonl) · [Final benchmark](evaluation/final_questions.jsonl) · [Frozen configuration](evaluation/frozen_config.json)
-- [Source attribution](docs/sources.md) · [Evaluation methodology](docs/evaluation.md)
-- [Security and limitations](docs/security.md) · [Reproduction and deployment](docs/reproduce.md)
-- [Technical audit](docs/audit.md) · [Portfolio case study](docs/case-study.md)
+- [Original source manifest](data/manifest.json) Â· [Final evaluation manifest](data/final_manifest.json) Â· [Public-demo allowlist](data/demo_manifest.json)
+- [Original benchmark](evaluation/questions.jsonl) Â· [Final benchmark](evaluation/final_questions.jsonl) Â· [Frozen configuration](evaluation/frozen_config.json)
+- [Source attribution](docs/sources.md) Â· [Evaluation methodology](docs/evaluation.md)
+- [Security and limitations](docs/security.md) Â· [Reproduction and deployment](docs/reproduce.md)
+- [Technical audit](docs/audit.md) Â· [Portfolio case study](docs/case-study.md)
 
 The [public archive demo](https://zenik-document-intelligence.streamlit.app/) uses a separate public-domain corpus. It disables uploads, external generation and cross-encoder overrides. The [ZENIK.AI case study](https://mwauramos.github.io/zenik-ai/projects/enterprise-document-intelligence-rag/) shows the architecture, measured results and application screenshots.
 
 The repository is publicly viewable. No separate open-source license is granted for the project code. See the source attribution for publisher terms.
 
 [Public archive demo screenshot](visuals/demo_preview.png)
+
+## Experimental Kenyan research extension
+
+The [archival Streamlit demonstration](https://zenik-document-intelligence.streamlit.app/) remains the public default. The Kenyan extension documents a separate [experimental preview](docs/kenya-experimental.md) and an optional local research environment. The preview can run locally from 11 publication summaries and 75 national indicator observations. The extended PDF vault requires separately authorised local sources.
+
+The frozen final challenge scored 68/82 overall in each scope. Both scopes missed the overall and abstention release gates. See the [evaluation methodology and measured denominators](docs/kenya-experimental.md#frozen-evaluation) for what passed, failure cases, and limitations.

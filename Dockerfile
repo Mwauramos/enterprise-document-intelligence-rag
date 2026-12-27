@@ -31,6 +31,8 @@ CMD ["python", "-m", "streamlit", "run", "app.py", "--server.address=0.0.0.0", "
 FROM runtime AS checks
 USER root
 COPY requirements.txt .
+COPY kenya kenya
+COPY kenya_data/phase2/cleared-publications.json kenya_data/phase2/public-series.json ./kenya_data/phase2/
 COPY tests tests
 RUN python -m pip install --no-cache-dir pytest==9.2.0 pip-audit==2.10.1 pypdf==7.4.2
 USER analyst

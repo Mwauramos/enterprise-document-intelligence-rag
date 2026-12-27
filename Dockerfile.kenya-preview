@@ -1,0 +1,27 @@
+FROM python:3.14-slim AS wheel-builder
+WORKDIR /build
+RUN apt-get update && apt-get install -y --no-install-recommends build-essential libjpeg62-turbo-dev zlib1g-dev \
+    && rm -rf /var/lib/apt/lists/*
+COPY requirements.txt .
+RUN python -m pip wheel --no-cache-dir --wheel-dir=/wheels -r requirements.txt
+RUN sha256sum /wheels/pillow-13.1.0.dev0-*.whl > /build/pillow-wheel.sha256
+
+FROM python:3.14-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+WORKDIR /project
+RUN apt-get update && apt-get install -y --no-install-recommends libjpeg62-turbo \
+    && rm -rf /var/lib/apt/lists/* \
+    && useradd --create-home --uid 10001 analyst
+RUN --mount=type=bind,from=wheel-builder,source=/wheels,target=/wheels \
+    python -m pip install --no-cache-dir --no-index /wheels/*.whl && python -m pip check
+COPY --from=wheel-builder /build/pillow-wheel.sha256 /build-provenance/pillow-wheel.sha256
+COPY --from=wheel-builder /build/requirements.txt /build-provenance/requirements.txt
+COPY rag rag
+COPY kenya/__init__.py kenya/acquire.py kenya/research.py kenya/phase2.py kenya/phase3.py ./kenya/
+COPY kenya_data/phase2/cleared-publications.json kenya_data/phase2/public-series.json ./kenya_data/phase2/
+COPY .streamlit .streamlit
+COPY kenya_phase3_app.py .
+COPY reports/kenya-phase3-final-public-summary.json ./reports/
+USER analyst
+EXPOSE 8501
+CMD ["python", "-m", "streamlit", "run", "kenya_phase3_app.py", "--server.address=0.0.0.0", "--server.port=8501"]

@@ -4,6 +4,7 @@ import re
 import subprocess
 
 ALLOWED = {".py", ".md", ".json", ".jsonl", ".yml", ".txt", ".toml", ".png", ".in", ".sha256", ".example", ""}
+ALLOWED_PREVIEW_FILES = {"Dockerfile.kenya-preview", "Dockerfile.kenya-preview.dockerignore"}
 RULES = [
     re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"),
     re.compile(r"(?i)\b(?:gh[pousr]_[a-z0-9]{30,}|github_pat_[a-z0-9_]{30,}|sk-(?:proj-)?[a-z0-9_-]{24,})\b"),
@@ -19,7 +20,8 @@ def check(root=Path(".")):
         local = path.relative_to(root)
         if not path.is_file() or excluded.intersection(local.parts) or any(p.startswith(".rag-") for p in local.parts):
             continue
-        if path.suffix.lower() not in ALLOWED or path.name in {".env", "secrets.toml"}:
+        allowed_type = path.suffix.lower() in ALLOWED or local.as_posix() in ALLOWED_PREVIEW_FILES
+        if not allowed_type or path.name in {".env", "secrets.toml"}:
             raise ValueError(f"Unexpected release file {local}")
         if path.stat().st_size > 5_000_000:
             raise ValueError(f"Unexpected large file {local}")

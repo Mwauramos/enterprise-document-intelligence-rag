@@ -1,0 +1,176 @@
+{
+  "version": "kenya-final-challenge-v1",
+  "benchmark_sha256": "8cbb91a9ba0e48a42a60a155a00b536767db0bcf248c76a88465c561088c72b1",
+  "mode": "local",
+  "execution": "actual frozen application engine",
+  "cases": 82,
+  "metrics": {
+    "coverage": {
+      "numerator": 82,
+      "denominator": 82,
+      "value": 1.0
+    },
+    "correctness": {
+      "numerator": 68,
+      "denominator": 82,
+      "value": 0.8292682926829268
+    },
+    "error_rate": {
+      "numerator": 0,
+      "denominator": 82,
+      "value": 0.0
+    },
+    "cross_year": {
+      "numerator": 12,
+      "denominator": 13,
+      "value": 0.9230769230769231
+    },
+    "retrieval_recall": {
+      "numerator": 104,
+      "denominator": 116,
+      "value": 0.896551724137931
+    },
+    "citation_precision": {
+      "numerator": 104,
+      "denominator": 109,
+      "value": 0.9541284403669725
+    },
+    "citation_recall": {
+      "numerator": 104,
+      "denominator": 116,
+      "value": 0.896551724137931
+    },
+    "numeric_accuracy": {
+      "numerator": 44,
+      "denominator": 51,
+      "value": 0.8627450980392157
+    },
+    "multi_step_accuracy": {
+      "numerator": 12,
+      "denominator": 13,
+      "value": 0.9230769230769231
+    },
+    "abstention_precision": {
+      "numerator": 19,
+      "denominator": 25,
+      "value": 0.76
+    },
+    "correct_abstention": {
+      "numerator": 19,
+      "denominator": 22,
+      "value": 0.8636363636363636
+    },
+    "unsupported_claim_rate": {
+      "numerator": 8,
+      "denominator": 146,
+      "value": 0.0547945205479452
+    }
+  },
+  "by_category": {
+    "ambiguous": {
+      "cases": 8,
+      "correct": 7,
+      "failures": {
+        "status_mismatch": 1
+      }
+    },
+    "county": {
+      "cases": 3,
+      "correct": 3,
+      "failures": {}
+    },
+    "cross_document": {
+      "cases": 10,
+      "correct": 6,
+      "failures": {
+        "reference_mismatch": 1,
+        "value_mismatch": 1,
+        "status_mismatch": 2
+      }
+    },
+    "cross_year": {
+      "cases": 13,
+      "correct": 12,
+      "failures": {
+        "calculation_mismatch": 1
+      }
+    },
+    "missing_evidence": {
+      "cases": 10,
+      "correct": 9,
+      "failures": {
+        "status_mismatch": 1
+      }
+    },
+    "multi_step": {
+      "cases": 13,
+      "correct": 12,
+      "failures": {
+        "value_mismatch": 1
+      }
+    },
+    "numerical": {
+      "cases": 9,
+      "correct": 8,
+      "failures": {
+        "status_mismatch": 1
+      }
+    },
+    "paraphrased": {
+      "cases": 7,
+      "correct": 4,
+      "failures": {
+        "status_mismatch": 3
+      }
+    },
+    "unsupported": {
+      "cases": 9,
+      "correct": 7,
+      "failures": {
+        "status_mismatch": 2
+      }
+    }
+  },
+  "gates": {
+    "coverage": {
+      "passed": true,
+      "observed": 1.0,
+      "rules": {
+        "min": 1
+      }
+    },
+    "correctness": {
+      "passed": false,
+      "observed": 0.8292682926829268,
+      "rules": {
+        "min": 0.85,
+        "max_drop": 0.05
+      }
+    },
+    "cross_year": {
+      "passed": true,
+      "observed": 0.9230769230769231,
+      "rules": {
+        "min": 0.8,
+        "max_drop": 0.05
+      }
+    },
+    "correct_abstention": {
+      "passed": false,
+      "observed": 0.8636363636363636,
+      "rules": {
+        "min": 0.95,
+        "max_drop": 0.05
+      }
+    },
+    "error_rate": {
+      "passed": true,
+      "observed": 0.0,
+      "rules": {
+        "max": 0
+      }
+    }
+  },
+  "median_ms": 1.5069520013639703,
+  "p95_ms": 2.5573470047675073
+}

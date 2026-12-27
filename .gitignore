@@ -10,3 +10,7 @@ __pycache__/
 .streamlit/secrets.toml
 
 .rag-demo/
+
+# Opt-in Kenya local sources and derivatives
+.kenya/
+/kenya_data/observations.json
