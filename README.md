@@ -1,5 +1,7 @@
 # Enterprise Document Intelligence & RAG
 
+**[Launch live app · US archive](https://zenik-document-intelligence.streamlit.app/)** · [Case study](https://mwauramos.github.io/zenik-ai/projects/enterprise-document-intelligence-rag/)
+
 A local research workspace for searching official documents, tracing excerpts to publisher pages and measuring answer coverage. It supports PDF, DOCX, XLSX, CSV, TXT and Markdown. The interface includes a document library, research workspace, source inspector, document intelligence view, evaluation dashboard and system monitor.
 
 ![Research Workspace showing the Mombasa water indicator and its cited PDF page](visuals/research_workspace.png)
