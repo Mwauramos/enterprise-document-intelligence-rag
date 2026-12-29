@@ -9,22 +9,21 @@ enableStaticServing = false
 gatherUsageStats = false
 
 [client]
-toolbarMode = "minimal"
+toolbarMode = "auto"
 showErrorDetails = "none"
 
 [theme]
-base = "light"
-primaryColor = "#00796B"
-backgroundColor = "#F6F9F8"
-secondaryBackgroundColor = "#FFFFFF"
-textColor = "#132B2B"
-borderColor = "#D7E4E1"
+baseRadius = "medium"
 showWidgetBorder = true
-baseRadius = "0.7rem"
-headingFont = "sans-serif"
-chartCategoricalColors = ["#00796B", "#2D6D92", "#BA6A33", "#6759A5", "#7C5A43", "#416765"]
 
-[theme.sidebar]
-backgroundColor = "#EAF3F1"
-secondaryBackgroundColor = "#FFFFFF"
+[theme.light]
+primaryColor = "#007269"
 textColor = "#132B2B"
+backgroundColor = "#F6F9F8"
+secondaryBackgroundColor = "#EAF3F1"
+
+[theme.dark]
+primaryColor = "#70E1C9"
+textColor = "#E5FAF7"
+backgroundColor = "#0D2224"
+secondaryBackgroundColor = "#193638"

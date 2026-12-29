@@ -63,7 +63,7 @@ def publication_type(row):
 
 
 def library():
-    heading("Document Library", "Browse official survey publications and inspect local ingestion status.")
+    heading("Document Library", "Browse four historical documents and open the original scans." if demo else "Browse official survey publications and inspect local ingestion status.")
     official = sum(safe_url(row.get("url", "")) for row in documents)
     scores("", [("Registered documents", len(documents), "Distinct document versions, including unreadable scans."),
                 ("Official publications", official, "Pinned official publisher PDFs."),
@@ -293,7 +293,7 @@ def monitor():
 
 
 st.sidebar.markdown("### ZENIK.AI")
-st.sidebar.caption("Document Intelligence")
+st.sidebar.caption("Public archive" if demo else "Document Intelligence")
 pages = [
     st.Page(research, title="Research Workspace", icon=":material/manage_search:", default=True),
     st.Page(library, title="Document Library", icon=":material/library_books:"),
