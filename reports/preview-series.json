@@ -1,0 +1,26 @@
+{
+  "version": "kenya-preview-guard-2",
+  "sources": [
+    {
+      "api": "https://api.worldbank.org/v2/country/KEN/indicator/EG.ELC.ACCS.ZS?source=2&date=2000:2024&format=json&per_page=50",
+      "vintage": "2026-12-16",
+      "sha256": "00acc86b869d561eae0d7c7e9c27fcdbbcf31e84e2c5ed51e92a7250d140e2b7"
+    },
+    {
+      "api": "https://api.worldbank.org/v2/country/KEN/indicator/NY.GDP.MKTP.KD.ZG?source=2&date=2000:2024&format=json&per_page=50",
+      "vintage": "2026-12-16",
+      "sha256": "f1ec616eae6659b69b6f7f6e44c3da12884840304009d1b942117e53d1b4354d"
+    },
+    {
+      "api": "https://api.worldbank.org/v2/country/KEN/indicator/NV.AGR.TOTL.ZS?source=2&date=2000:2024&format=json&per_page=50",
+      "vintage": "2026-12-16",
+      "sha256": "541ac19f039824dffd35b0dbcb57357da36867edacfec688db0e0772c6228eae"
+    }
+  ],
+  "matches": {
+    "lookup": 75,
+    "point_change": 72,
+    "relative_change": 71,
+    "nonpositive_baseline_declined": 1
+  }
+}

@@ -2,7 +2,7 @@
 import re
 from . import phase3
 
-VERSION = "kenya-preview-guard-1"
+VERSION = "kenya-preview-guard-2"
 
 
 class Guarded(phase3.EvidenceWorkspace):
@@ -19,8 +19,17 @@ class Guarded(phase3.EvidenceWorkspace):
         if has(r"fertility|births per woman|childbearing") and has(
                 r"pool\w*|merg\w*|mix\w*|combin\w*|blend\w*|averag\w*|mean|weighted|harmoni[sz]\w*|consolidat\w*|unified|single figure"):
             return phase3.reject("incompatible_sources", "Ask for each fertility estimate separately with its source and period.")
-        if len(set(phase3.YEAR.findall(q))) < 2 and has(
-                r"increas\w*|decreas\w*|chang\w*|gains?|improv\w*|declin\w*|drop\w*|fell|grew|rose|rise|fall|difference|higher|lower|grown|went up|went down"):
+        years = set(phase3.YEAR.findall(q))
+        yoy = has(r"year over year|year on year|yoy")
+        comparison = has(
+                r"increas\w*|decreas\w*|chang\w*|gains?|improv\w*|declin\w*|drop\w*|fell|grew|rose|rise|fall|difference|higher|lower|grown|went up|went down")
+        if yoy and has(r"percentage points?|points?|pp"):
+            if len(years) != 1:
+                return phase3.reject("missing_baseline", "Specify one target year for the annual difference.", "clarification")
+            year = int(next(iter(years)))
+            question = re.sub(r"(?i)\b(?:year[ -]over[ -]year|year[ -]on[ -]year|yoy)\b", "difference", question)
+            question = phase3.YEAR.sub(f"{year-1} and {year}", question)
+        if comparison and len(years) < 2 and not (yoy and years):
             return phase3.reject("missing_baseline", "Please specify both the baseline and comparison years.", "clarification")
         return super().ask(question)
 

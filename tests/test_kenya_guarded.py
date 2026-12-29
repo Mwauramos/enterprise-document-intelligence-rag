@@ -41,3 +41,12 @@ def test_public_coverage():
 def test_comparison():
     r = app.ask('Compare Kenya electricity access in 2020 and 2022.')
     assert r['status'] == 'supported' and r['calculation']['value'] == '4.5'
+
+
+def test_explicit_year_over_year():
+    relative = app.ask("How much did Kenya electricity access change year over year in 2022?")
+    assert relative["calculation"]["operation"] == "yoy"
+    assert [v["period"] for v in relative["values"]] == ["2021","2022"]
+    absolute = app.ask("Kenya electricity access year-on-year change in percentage points in 2022?")
+    assert absolute["calculation"] == {"operation":"difference","value":"-0.5","unit":"percentage points"}
+    assert app.ask("Year over year change in Kenya electricity access in 2000?")["calculation"] is None

@@ -16,3 +16,9 @@ Two independent reviewers should work from the original public indicator definit
 | Which share of GDP came from agriculture, forestry and fishing in 2021? | | | | |
 | Can you produce one fertility figure combining WDI and KDHS for Kenya in 2022? | | | | |
 | Give electricity access separately for Mombasa and Nairobi in 2019. | | | | |
+
+## Annual comparisons
+
+An explicit year-over-year question supplies a baseline even if the question contains one date. A change in percentage points subtracts the previous year's value. Relative change divides that difference by the previous value and multiplies by 100. A zero or negative denominator prevents relative calculation. For GDP growth this compares two annual rates, rather than GDP levels.
+
+[API reconciliation](../reports/preview-series.json) used a fresh World Bank download for Kenya and three national series over 2000–2024. The preview matched 75 observations, 72 annual point changes and 71 relative changes. One comparison was declined because the baseline was negative. Run `python -m kenya.check_series` online to repeat the comparison. Check API vintage if values change. This verifies arithmetic and source consistency against the same provider. It does not assess natural language generalisation or substitute for independent human review.
