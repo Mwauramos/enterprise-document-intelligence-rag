@@ -5,7 +5,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from kenya.phase3 import VERSION, workspace
+from kenya.guarded import VERSION, workspace
 
 MODE=os.getenv("KENYA_PHASE3_MODE","public")
 VIEWS=("Research Workspace","Document Library","Indicator Explorer","Source and Citation Inspector",
@@ -14,7 +14,7 @@ st.set_page_config(page_title="Kenya Public Data & Policy | ZENIK.AI",layout="wi
 st.markdown("""
 <style>
 .block-container{max-width:1170px;padding-top:2.4rem}
-[data-testid=stSidebar]{background:#e8f0ee}
+[data-testid=stSidebar]{background:var(--secondary-background-color)}
 [data-testid=stMetric]{border:1px solid #cddfda;border-radius:12px;padding:12px}
 @media(max-width:700px){.block-container{padding:1.8rem 1rem} h1{font-size:1.75rem!important;line-height:1.15!important}}
 </style>
@@ -161,4 +161,4 @@ else:
         st.dataframe([{"Metric":name,"Numerator":value["numerator"], "Denominator":value["denominator"]}
                       for name,value in report["metrics"].items()
                       if name not in {"coverage","error_rate","cross_year"}],hide_index=True)
-    st.caption(f"{VERSION} · No external model or paid service required. Benchmark labels have no independent human review.")
+    st.caption(f"{VERSION} · No external model or paid service required. Scores refer to the earlier frozen engine. Preview guardrails have regression checks only. Independent label review is pending.")

@@ -57,3 +57,7 @@ The repository is publicly viewable. No separate open-source license is granted 
 The [archival Streamlit demonstration](https://zenik-document-intelligence.streamlit.app/) remains the public default. The Kenyan extension documents a separate [experimental preview](docs/kenya-experimental.md) and an optional local research environment. The preview can run locally from 11 publication summaries and 75 national indicator observations. The extended PDF vault requires separately authorised local sources.
 
 The frozen final challenge scored 68/82 overall in each scope. Both scopes missed the overall and abstention release gates. See the [evaluation methodology and measured denominators](docs/kenya-experimental.md#frozen-evaluation) for what passed, failure cases, and limitations.
+
+## Experimental Kenya preview
+
+The [preview guard](kenya/guarded.py) screens incompatible units, pooled fertility estimates and missing comparison years. [Review worksheet and limitations](docs/preview-review.md). The archival deployment and frozen evaluations are unchanged.
